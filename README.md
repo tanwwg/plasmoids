@@ -2,6 +2,10 @@
 
 Chess, Clock, and Quote widgets for KDE Plasma 6.
 
+## Credits
+
+Icons from [Lucide](https://lucide.dev/).
+
 ## Link the widgets
 
 Run this from the repository root. If you don't already have a per-user `plasmoids` directory, link the whole checkout so Plasma can also discover widget folders you add later.
